@@ -1,5 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Wallet, TrendingUp, Coins, DollarSign, Info, AlertCircle, CheckCircle, ExternalLink, Percent } from 'lucide-react';
+import { WalletContextProvider } from './WalletContextProvider';
+import { WalletConnectButton } from './components/WalletConnectButton';
+import { useWallet } from './hooks/useWallet';
 
 // Interfaces for TypeScript
 interface PoolStats {
@@ -44,8 +47,8 @@ const mockUserVault: UserVault = {
 };
 
 const LiquidStakingApp: React.FC = () => {
-  const [connected, setConnected] = useState<boolean>(false);
-  const [userBalance, setUserBalance] = useState<number>(125);
+  const { connected, balance } = useWallet();
+  const [userBalance, setUserBalance] = useState<number>(balance || 0);
   const [userLiquidTokens, setUserLiquidTokens] = useState<number>(3.2567);
   const [userVault, setUserVault] = useState<UserVault>(mockUserVault);
   const [stakeAmount, setStakeAmount] = useState<string>('');
@@ -68,27 +71,19 @@ const LiquidStakingApp: React.FC = () => {
     }, 1000);
   }, []);
 
+  // Update user balance when wallet balance changes
+  useEffect(() => {
+    if (balance !== null) {
+      setUserBalance(balance);
+    }
+  }, [balance]);
+
   const showNotification = (type: Notification['type'], message: string) => {
     setNotification({ type, message });
     setTimeout(() => setNotification({ type: '', message: '' }), 5000);
   };
 
-  const connectWallet = () => {
-    setLoading(true);
-    setTimeout(() => {
-      setConnected(true);
-      setLoading(false);
-      showNotification('success', 'Wallet connected successfully!');
-    }, 1500);
-  };
-
-  const disconnectWallet = () => {
-    setConnected(false);
-    setUserBalance(0);
-    setUserLiquidTokens(0);
-    setUserVault(mockUserVault);
-    showNotification('info', 'Wallet disconnected');
-  };
+  // Wallet connection is now handled by the WalletConnectButton component
 
   const handleStake = async () => {
     if (!stakeAmount || parseFloat(stakeAmount) <= 0) return;
@@ -277,18 +272,7 @@ const LiquidStakingApp: React.FC = () => {
           <p className="text-purple-200 mb-6 max-w-md">
             Stake your SOL, borrow against your stake, leverage your position, or short liquid tokens while earning rewards.
           </p>
-          <button
-            onClick={connectWallet}
-            disabled={loading}
-            className="bg-purple-600 hover:bg-purple-700 disabled:bg-purple-800 text-white font-bold py-3 px-8 rounded-lg transition-colors duration-200 flex items-center space-x-2 mx-auto"
-          >
-            {loading ? (
-              <div className="animate-spin rounded-full h-5 w-5 border-b-2 border-white"></div>
-            ) : (
-              <Wallet className="h-5 w-5" />
-            )}
-            <span>{loading ? 'Connecting...' : 'Connect Wallet'}</span>
-          </button>
+          <WalletConnectButton />
           <div className="mt-8 p-4 bg-blue-500/20 rounded-lg border border-blue-500/30">
             <div className="flex items-center justify-center space-x-2 mb-2">
               <Info className="h-4 w-4 text-blue-400" />
@@ -318,12 +302,7 @@ const LiquidStakingApp: React.FC = () => {
                 <div className="text-purple-300">Liquid Tokens: {userLiquidTokens.toFixed(6)}</div>
                 <div className="text-yellow-300">Borrowed: {userVault.borrowedAmount.toFixed(4)} SOL</div>
               </div>
-              <button
-                onClick={disconnectWallet}
-                className="bg-red-600 hover:bg-red-700 text-white text-sm py-2 px-4 rounded-lg transition-colors"
-              >
-                Disconnect
-              </button>
+              <WalletConnectButton />
             </div>
           </div>
         </div>
@@ -894,6 +873,14 @@ const LiquidStakingApp: React.FC = () => {
   );
 };
 
-export default LiquidStakingApp;
+const App: React.FC = () => {
+  return (
+    <WalletContextProvider>
+      <LiquidStakingApp />
+    </WalletContextProvider>
+  );
+};
+
+export default App;
 
 
