@@ -1,14 +1,27 @@
-# Node
-**/node_modules
-**/build
+# Solana / Anchor
+target/
+*.so
+*.out
+*.rlib
+*.dylib
 *.log
+node_modules/
+anchor_project/test-ledger/
+*.log
+*.rlib
+*.dylib
 
-# Anchor/Solana
-anchor_project/target
-anchor_project/.anchor
-anchor_project/test-ledger
-anchor_project/target/**
+# Local test ledger
+test-ledger/
+.anchor/
+*.ledger/
 
-# OS/Editor
+# Node
+node_modules/
+dist/
+build/
+
+# IDE / OS
 .DS_Store
-.vscode
+.vscode/
+.idea/
