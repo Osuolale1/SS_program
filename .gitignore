@@ -1,0 +1,14 @@
+# Node
+**/node_modules
+**/build
+*.log
+
+# Anchor/Solana
+anchor_project/target
+anchor_project/.anchor
+anchor_project/test-ledger
+anchor_project/target/**
+
+# OS/Editor
+.DS_Store
+.vscode

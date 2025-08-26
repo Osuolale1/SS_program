@@ -1,0 +1,61 @@
+[package]
+name = "liquid_staking"
+version = "0.1.0"
+description = "Created with Anchor"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "liquid_staking"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+
+
+[dependencies]
+anchor-lang = { version = "0.31.1", features = ["init-if-needed"] }
+anchor-spl = { version = "0.31.1", features =  ["token_2022"]}
+
+[lints.rust]
+unexpected_cfgs = { level = "allow", check-cfg = ["cfg(feature, values(\"cpi\", \"default\", \"idl-build\", \"no-entrypoint\", \"no-idl\", \"no-log-ix-name\"))"] }
+deprecated = "allow"
+
+
+
+
+
+
+
+
+
+
+
+
+# [package]
+# name = "liquid-staking"
+# version = "0.1.0"
+# description = "Liquid Staking Protocol on Solana"
+# edition = "2021"
+
+# [lib]
+# crate-type = ["cdylib", "lib"]
+# name = "liquid_staking"
+
+# [features]
+# no-entrypoint = []
+# no-idl = []
+# no-log-ix-name = []
+# cpi = ["no-entrypoint"]
+# default = []
+
+# [dependencies]
+# anchor-lang = "0.29.0"
+# anchor-spl = "0.29.0"
+
+# [dev-dependencies]
+# tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

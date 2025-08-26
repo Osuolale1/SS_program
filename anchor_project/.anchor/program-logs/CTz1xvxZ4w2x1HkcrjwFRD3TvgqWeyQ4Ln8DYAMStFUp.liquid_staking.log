@@ -1,0 +1,794 @@
+Streaming transaction logs mentioning CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp. Confirmed commitment
+Transaction executed in slot 7869:
+  Signature: 4rEZZii5dmY1QY2ZPe5hQuVpJjzmUaiYzrfDsfozJednph1p1BSyUgPCmRzGY4SKEmvqjLebncwcqb3Zk6bKD3ff
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 184626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 20375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7872:
+  Signature: 3LNu5ie7puU6nQciz3QDnSKGi5KR4kLSvxvwoGua3s5FhfDgoXs8Sdk4mEd9n6eJ1n3t15PAsc3joybuTxJyogLq
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 0 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17361 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7879:
+  Signature: 3UBNW5VusAMMSwPMoJ3zfKssUwcfAq37ubvooSnwozsb6dS5ggwm3rybBhVcFiJWyWLKEFU2DCwYh7aA3y4EwaFU
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7881:
+  Signature: 5fMxAkhHhcMrEZZXdAvjQc8PpnRSb5caqRfVKcS9ABKB5DXmQLrrU39FShd3UBzfGhN1S2RqcHrfJ9teJS4wozu5
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190981 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS68fgtFQEalF6moWKVTUeIhiHxft00RSy8tVJigENlMKmQDKmjsAAAAAAMqaOwAAAAAAypo7AAAAAA==
+    Program log: Staked 1000000000 SOL, minted 1000000000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15391 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7884:
+  Signature: PuGHgUrEd41PCG7BbXT6AY5d2Rr7k5UUwdonwmFQxpnfqrTuUd9jtSbVcHZk8XjVKg4Wg3p4A67PGrzZTJZvuwS
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7886:
+  Signature: 5hdBR7eJsTKCWBUrJm9iPSFmoNpJ1FELxxPvDs4A2e1v8aiesuPNy7Q5pdXQLGmbifZbPYEtkUJkA8RaF8m9W37W
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190981 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS6+EL3d2LkPmoVBd54ohi8Wyvu/q4oKrcDVihrKK5zTUygDKmjsAAAAAAMqaOwAAAAAAypo7AAAAAA==
+    Program log: Staked 1000000000 SOL, minted 1000000000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15391 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7888:
+  Signature: UFKiKcUYFH1FJnWvzGDh8w5xi4TA8ovmTwh9hKoLqAQMoM19VhtwCZ51FHyPHB12DD4UawBEvX8wNrV2U2KAFp9
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190728 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS69JYIwAXY5wi+7WgflrB4QwRIM6/0MZFjA/24GFI+pL+ABlzR0AAAAAAGXNHQAAAAAAL2hZAAAAAA==
+    Program log: Staked 500000000 SOL, minted 500000000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15636 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7891:
+  Signature: QXt1hs8YuwfirFQhbrZdH5yR2vpKy6Fr4NTdrL72y71tsCcDhJ7rb9BGWXds5CcXg5oy9t1x3CrmUdruCp2HjQw
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7895:
+  Signature: 5eZSgtG5Emi324VnS53xfVbzXVYn63EiZBzLeEDXj3maJJrrEXCA6266N1L5ZEwFZE1vGgXKp5GYCjKXD6MbnHys
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 183126 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 21875 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7899:
+  Signature: 4o4xDZMLSZUVbhJNSTMQMh4ZWygtHEQkyPw7W9RRB1kxTwSEPuVMwKmEMjJuRXGFkhnwAD5ynRrvXFu95ev2zFtr
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7903:
+  Signature: 3Tpjo91zAC3E1dGpxa4jate8YCXpfxbx5tZuGH9LpfwSCq9gkgcjj2Z5JPXqiv2rvSCuvPfTS4RuqFki6xJw3umh
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7905:
+  Signature: 5Vxt2yry2Zu7xP3ABq5VKQmBwcmuYQ51ApGFjTiDs3b72cyyKAswzB6ZHcEaJW3EEcyDrJjD7xJc8Mv2pC8BbEGx
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190981 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS694U7ZRzpVxn7TRwvJrsU650aKbkAisiuejUujSeE7DNgDKmjsAAAAAAMqaOwAAAAAAypo7AAAAAA==
+    Program log: Staked 1000000000 SOL, minted 1000000000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15391 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7906:
+  Signature: 4FpDpgKzCCrZfP4j68CTNbheChYwz2SMcK4d2WRHBmEdcQfnLYzXNcx2bAVC3M8xTAUsMFwEF1RjywK7YLHDjayk
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Unstake
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Burn
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4707 of 192742 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: omiJ5FEDT8V4U7ZRzpVxn7TRwvJrsU650aKbkAisiuejUujSeE7DNgBlzR0AAAAAwBmBHQAAAABAS0wAAAAAAECwGR4AAAAA
+    Program log: Unstaked 500000000 liquid tokens for 495000000 SOL (fee: 5000000)
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 14145 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7909:
+  Signature: bU24n1Qdc1TnipkimGkduRZ8758BXb8PyfVLJNVKVm89TqQmkU7ek9GWPkexsybmGHyuTuzrjNuiubXgfhJaMgg
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7911:
+  Signature: 4KG3dbXWDyTgy4NQLFMp9GZQryAe6xzveJPuaTqbfbtppNcZybcan8TcKjPXDR7ZtWmMnFcfD85e75NwBKunQDzB
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190981 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS69CpytMx8DnFyttyjbWKj4zBegLQmyxcndxZNTDGQRFPgDKmjsAAAAAAMqaOwAAAAAAypo7AAAAAA==
+    Program log: Staked 1000000000 SOL, minted 1000000000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15391 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7912:
+  Signature: 3jYBrrzanUREvrmct9NnmVPmgypLGvMvQvfG82kcfaBPGKGHmQCgqNixCbfeimCD23m1ZPfuP7nace3zN7p8KN7J
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Unstake
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Burn
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4707 of 192742 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: omiJ5FEDT8VCpytMx8DnFyttyjbWKj4zBegLQmyxcndxZNTDGQRFPgDKmjsAAAAAgDMCOwAAAACAlpgAAAAAAICWmAAAAAAA
+    Program log: Unstaked 1000000000 liquid tokens for 990000000 SOL (fee: 10000000)
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 14153 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7915:
+  Signature: 5y6VYtxg8X4vVrLaSpt2MxS8LPxzvDMB26osmHb5CAeNjrB3dP5Hb2ywgckh3jMTm7NgJeXNmgXkemKEsBRMzx3w
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7917:
+  Signature: 4pDqyuCnbXEDA3tUK4T8mksPZmYCUwU7A3e9fxBTdaEtAMbonHdB63Br7W8awcAnJXEVPbZXMNH7uLoN6W4BYczW
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190981 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS6/e804gsfJPD5mCfMbcfDJTaA0DRQwno++Qx9L4Tx4PBgDKmjsAAAAAAMqaOwAAAAAAypo7AAAAAA==
+    Program log: Staked 1000000000 SOL, minted 1000000000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15391 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7920:
+  Signature: UcVaLQQgg1xBVSfUiRvthzrsuKn3S75pbUQmQy4Bex3h16rXV64A74jFjsm6p32RfoizdKraw5ajdxkhNvMtfTn
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 186126 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 18875 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7922:
+  Signature: 4NJn6hPqRzpgds64sV6u6jK5MohVEN31bK1FxA9Svp93uoeoALk4zuT4YmMVxaxiJ7ujcfGwi7LSHwJuobsCNznX
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190981 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS69ONWVIY19UE3caXkniwVtCEuuwLYpxdCWXyAJJfRfaYQDKmjsAAAAAAMqaOwAAAAAAypo7AAAAAA==
+    Program log: Staked 1000000000 SOL, minted 1000000000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15391 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7925:
+  Signature: 4TjNw7N9g4w5TMsEwJFMTd2Ace7DJFvS8RWZJ8LgNxHUtyN2sSWc52JM8AMAJueAzMKuXd9W346NJK6gqVGPKHdE
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 184626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 20375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7926:
+  Signature: 3NxCXJnjj7azgihG6Heau9NeJLWizsLJ8haojNBxLQ2sd9vvpqsnWfkKLHZRGsmDXS3sv2gum7TSdG6pQVgvG2ZW
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: AddRewards
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: Otv7helXJu0AZc0dAAAAAABlzR0AAAAA
+    Program log: Added 500000000 SOL rewards, total staked now: 500000000
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 6696 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7929:
+  Signature: 3aMNqnqkBGatsEUE57h9WVMnjgtCtryvSf5sKzwD896nu5d1WA4xamSRTNtjWS49VEmno15XJV74uEL5MSMjPcnY
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 186126 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 18875 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7930:
+  Signature: 5kJ5p2gS1XTe1GgkuheskE32c3qMb9QZQuXbNuoidTTQnv7LrpRqs4s6ouqfUuYYNkYTvThzYjp2GkB9ufLKAqno
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: AddRewards
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: Otv7helXJu0Ao+ERAAAAAACj4REAAAAA
+    Program log: Added 300000000 SOL rewards, total staked now: 300000000
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 6696 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7931:
+  Signature: 4hZErnjfGdB1AxUZpBDXKfQcGnSgdBM2SQdoJqmZruiD1DZsS8bk9Mj3witBqLM7fti84yD9qQkv9NiHbJdiehZH
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: AddRewards
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: Otv7helXJu0AwusLAAAAAABlzR0AAAAA
+    Program log: Added 200000000 SOL rewards, total staked now: 500000000
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 6696 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7934:
+  Signature: 22FSzqSrvWi8RYRKDLhb3Rumak4QyL7T3CuFF9mX6XLphn3XGtNjeJRLM6JMTJbKH9vUEPBWeWhubVjx21wQAkq5
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7937:
+  Signature: 2PBZ3TANGPkvTNCMwjw5zUfnoSdGKEAmy18Ss6ySzwu8iv8skRpnMubtXpTfSBUc5tdiDcmyiTyJhdkrqqAUcsUQ
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 186126 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 18875 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7942:
+  Signature: 3XhuFFCP31WZUWe2s3T8Y5yKuoKbX7TrG5d1ZC4TmN1z9uPrPCMoJPDhuRyv6uw1LtsEZh3eb8krNqMjdof4YFk9
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 181626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 23375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7945:
+  Signature: NNrQRXvrtGNqQZdMmkFWBQC4FFcA8ppxiXJKdcuRYtKXRc1H4h8EaM2oUrazBGVansCJVhkupKVjdZHBtRwRJyK
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7947:
+  Signature: 3rv8mXiTsYf87XP6WYNv6ndUy8SWkgyQfkLu4Dufnsd7dAxJ5rz4JAf1Y9dMV2yX6ARozrBkH2CxdLchposZydE8
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190981 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS69+VFXMsf5zfyysgLhph+nJbQlbUY5cKZ6c5+OLeCStOgDKmjsAAAAAAMqaOwAAAAAAypo7AAAAAA==
+    Program log: Staked 1000000000 SOL, minted 1000000000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15391 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7950:
+  Signature: WuyAFABJPKmk2jSZACefu6pQ45Y9T8dANnWEvEVnmWe6eJA9NYdxmmY8zVSaJU6t7pBtpGjih4Q4peCA9SwvwMS
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7952:
+  Signature: evviuFEJ1N4atfREpvKkwRGyWj2hCtFPG1WYtDbZQtSeZnU2K6WpU1shEXaiED53KqovhrqaQjNfqHmmufVJcE3
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190981 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS68+Sbnh+V66bvOBemNNZdW8Rny3jA6HS1BDm5ry6SgyrADKmjsAAAAAAMqaOwAAAAAAypo7AAAAAA==
+    Program log: Staked 1000000000 SOL, minted 1000000000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15391 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7953:
+  Signature: 3XbJTUhsDFKmTv8p3RLjzEPXvpF2UiP5urufv9hHZRXLQsGniV8SZLYPgo6Eh4oe3GNA9k6kJwGnnvpSYkoyYc8h
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: AddRewards
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: Otv7helXJu0AZc0dAAAAAAAvaFkAAAAA
+    Program log: Added 500000000 SOL rewards, total staked now: 1500000000
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 6700 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7956:
+  Signature: 2varWwnMBsFLw344uc5SX5WWnBekj9dRzgEiBnNFUButKrRFhihD7AcRyNiZB1XoVmw55NasHA75oXv39t1CAajG
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 181626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 23375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7959:
+  Signature: 5x9VG5KAtDTJSr1XCbV7tGKbcQxt7oRbCdRdLmEEcqFaEJxSgj2dk9zdkKiDhF5ayxuhAo7dwXW7Z59TJMVSrviC
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190981 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS68uRnuqT7mszRYWLWLy2D2/8J9LuDuQtA7DIzi/nLp6ygDKmjsAAAAAAMqaOwAAAAAAypo7AAAAAA==
+    Program log: Staked 1000000000 SOL, minted 1000000000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15391 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7960:
+  Signature: 2NoJWroKE9yopGeVs5JNNR9ezDb9QsaBXXYfdrted78SKb4mLDTqvsTsR6sa3Pmy4bxZQTMYKNj7dSeJTXnETxya
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: AddRewards
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: Otv7helXJu0AwusLAAAAAACMhkcAAAAA
+    Program log: Added 200000000 SOL rewards, total staked now: 1200000000
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 6700 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7961:
+  Signature: 4aVnSJtk5taJZUH5X1gagXKQPxKwxSC36GZkYPMCkNmj95rC7m456usWskdj8fbcJEjCZHrqSTGbqxXcF8CDwzQ5
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190728 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS6/d6kG0InCWhA6SPkB8WA5bjshA9alNt5dwQ6A57COEiABGwyMAAAAAAGXNHQAAAAAA0klrAAAAAA==
+    Program log: Staked 600000000 SOL, minted 500000000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15636 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7962:
+  Signature: zN2EpfFqKT81CCAi6EbZxnG3cPgQPeWd1Ug5PPT9cwnsUjRSxrp9FohFpmumFRS12qmqufFBNVeRPNAVG4yu5vw
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Unstake
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Burn
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4707 of 192742 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: omiJ5FEDT8UuRnuqT7mszRYWLWLy2D2/8J9LuDuQtA7DIzi/nLp6ygBlzR0AAAAAgLhnIwAAAACAjVsAAAAAAIAZ4kcAAAAA
+    Program log: Unstaked 500000000 liquid tokens for 594000000 SOL (fee: 6000000)
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 14145 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7965:
+  Signature: 5nNdSC6eTRa66bJfVQqu3fQC1EAQPShMmCYKoDZUqjeixKnRbp5y5uY76tDGvjLv8Gfv9Dmx9igqUaNruZAkt3Vd
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7967:
+  Signature: 5MZ1B47nvcfEydCJ9iLeXbCwnGzYiPQ2MnFR4pvjoYE6KE9kyt66qut1UJDXL8qbtknedtUu8Dq8BNQ6mHPTTipk
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190981 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS6/Xd+CzaTF1yNezEvHaP+JwVNxEysjFx/sQEvWMk2FJTOgDAAAAAAAA6AMAAAAAAADoAwAAAAAAAA==
+    Program log: Staked 1000 SOL, minted 1000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15307 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7970:
+  Signature: 2EnynBczBaDBzSarF1nZgwSwhLTp22Q1nm3D3YdZ1egtoJCfqPqLGpXJozH6yDKNaucwffJD8d5vFQs5YTtcF1Wq
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 186126 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 1000 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 18878 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7972:
+  Signature: wbbovtcnphdxw4xA4DeH3hiYGZcHkj6LrBufXoBLqBn4DgHr1XCf6LJjS1LatxVVPcH34rM563jTbhk7KNZB28S
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190981 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS6/92E9821QSnWENENju3p53HIosM1tK9pdi50qVM8QLPwDKmjsAAAAAAMqaOwAAAAAAypo7AAAAAA==
+    Program log: Staked 1000000000 SOL, minted 1000000000 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15391 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7973:
+  Signature: 2HvaKgrwPCSqCYkZULgQvHRT8o12arSgqgrfYMk7kspzKkEA3yqM6q2ucjC55s7NBH12YgSXAQWQx62cmckQPgPF
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Unstake
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: Burn
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4707 of 192742 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: omiJ5FEDT8X92E9821QSnWENENju3p53HIosM1tK9pdi50qVM8QLPwDKmjsAAAAAAOmkNQAAAAAA4fUFAAAAAADh9QUAAAAA
+    Program log: Unstaked 1000000000 liquid tokens for 900000000 SOL (fee: 100000000)
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 14161 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7976:
+  Signature: 5kqVhkNos5SKDjLTNauT8VDeM8Edq7U3eYUEMtu2pVjHJiG5Lfb5uRj6UfxKj4zTFp4yA42ohjrVrNxpud2SDGJ5
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7980:
+  Signature: 4QU1BSMTqj3pJzCc5aPz84GeMwoPLeNnXCWp9CHwiUBXkYj6DGg1pBYjW7thThyTMnbepcGL7pbcV13mdyj8hiBF
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7983:
+  Signature: 5NePuRDk6RfbxxxLRhQubRdyvwXJpHhxyFdLies9xm2xMdNSyVfgyV2DiBD1nsEJs6ygLJTAByoxYVSbYX2cKxCo
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190981 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS6/W/+Fif/WgISLo/YefKF9k6R2jCQJ0rNByksIBfYArQgHh9QUAAAAAAeH1BQAAAAAB4fUFAAAAAA==
+    Program log: Staked 100000001 SOL, minted 100000001 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15383 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7984:
+  Signature: jTZPt94icmQnZ6HxBkW1nXDcD2LsnAueUVHpbPz8ZPc61d9kbAAC8hkBiijaRdX57RVNYijqFFvvUirB6tc78yM
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: AddRewards
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: Otv7helXJu0VFgUAAAAAABb3+gUAAAAA
+    Program log: Added 333333 SOL rewards, total staked now: 100333334
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 6672 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7985:
+  Signature: 51f2m2Mz7n5hHPdFXjpeiUakypMTHAYJ3KRWifc8peAVZhfJgWvDPhbNN215sAXBoErKtt45VwLNEAsEof1KzxbM
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: Stake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: MintTo
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4492 of 190728 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program data: 4oa8rRMhS6+RxoU5Wy+tSIahfy1d0aKsM8Ht6uSUBNMqfZ5t5u1KpQHh9QUAAAAAP8/wBQAAAAAX2PALAAAAAA==
+    Program log: Staked 100000001 SOL, minted 99667775 liquid tokens
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 15628 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7988:
+  Signature: 28Xbix66Pk33x3KjqaxG6odxFbgENbENx2mWddUfsvAB4QC3dorunQVNE5nqHvm94ByuMRFWurqPZPHv7kh1bb1s
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 186126 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 18875 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
+Transaction executed in slot 7993:
+  Signature: 5FFSsF7S5YBeXbJ83c6XHpQNTNXG5136RRbgxWeGVoaCzhsw5sQTbYdSH1Uz2uioxXzguEBR938EUQHdYp5xDRog
+  Status: Ok
+  Log Messages:
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp invoke [1]
+    Program log: Instruction: InitializePool
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+    Program log: Instruction: InitializeMint2
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 2780 of 187626 compute units
+    Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+    Program log: Pool initialized with fee rate: 100 basis points
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp consumed 17375 of 200000 compute units
+    Program CTz1xvxZ4w2x1HkcrjwFRD3TvgqWeyQ4Ln8DYAMStFUp success
